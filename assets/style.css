@@ -150,9 +150,10 @@ body.landing footer a { color: var(--link); }
 body.landing .a2hs-row { margin: 0 0 0.75rem; }
 body.landing .btn {
   font: inherit;
-  font-size: 0.95rem;
+  font-size: 0.9rem;
   font-weight: 600;
-  padding: 0.6rem 1.1rem;
+  line-height: 1.2;
+  padding: 0.5rem 0.95rem;
   border-radius: 999px;
   border: 1px solid var(--border);
   background: var(--panel);
