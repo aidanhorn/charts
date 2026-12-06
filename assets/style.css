@@ -147,6 +147,22 @@ body.landing footer {
   padding-top: 1rem;
 }
 body.landing footer a { color: var(--link); }
+body.landing .a2hs-row { margin: 0 0 0.75rem; }
+body.landing .btn {
+  font: inherit;
+  font-size: 0.95rem;
+  font-weight: 600;
+  padding: 0.6rem 1.1rem;
+  border-radius: 999px;
+  border: 1px solid var(--border);
+  background: var(--panel);
+  color: var(--link);
+  cursor: pointer;
+}
+body.landing .btn:hover { border-color: var(--link); }
+body.landing .btn[hidden], body.landing .note[hidden] { display: none; }
+body.landing .a2hs-row:has(> .btn[hidden]) { display: none; }
+body.landing footer p.note { margin: 0 0 0.75rem; line-height: 1.4; }
 
 /* Mobile: wrap the top nav so every tab is visible, size both bars to
    their text (no reserved empty strip), and keep them sticky. */
@@ -208,7 +224,7 @@ body.landing footer a { color: var(--link); }
     min-height: 0;
   }
   body.landing main {
-    padding: 0.15rem 1rem 2rem;
+    padding: 0.15rem 1rem 1rem;
   }
   body.landing p.intro {
     margin-top: 0.15rem;
@@ -227,5 +243,6 @@ body.landing footer a { color: var(--link); }
   body.landing footer {
     border-top: none;
     padding-top: 0;
+    margin-top: 1rem;
   }
 }
